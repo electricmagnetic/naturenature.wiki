@@ -10,6 +10,8 @@ This list contains security assumptions made about the privacy of data contained
 
 - July 2023: **Dictionary**
   - The 'dictionary' table (a list of terms and their meanings) is considered to be public, and is accordingly stored in the browser's localStorage to improve website performance. It can be cleared manually using a button currently on the 'Account' page.
-  - *Consideration* nothing in the table is private information
+  - **Considerations** nothing in the table is private information
 - July 2023: **Public Events/Records**
-  - Basic functionality was enabled to make certain records/events publicly visible (through the use of an is_public boolean column)
+  - Basic functionality was enabled to make certain records/events visible to anonymous users (through the use of an is_public boolean column). This is to enable sharing of relevant information to public-facing (i.e. citizen science) websites.
+  - **Considerations** by default events are private, and it is displayed on the user interface if this is not the case 
+  - _May wish to introduce more fine-grained control (at a record level) and consideration must be given to hiding contributor information (i.e. email address)_
