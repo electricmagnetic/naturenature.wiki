@@ -9,3 +9,5 @@ The follow is a list of general (non-security) assumptions that have been made a
   - However, as the front-end is most likely the primary way to interface with this data, it made sense to have easily usable and modifiable GeoJSON.
   - The main downside is that it's harder to edit geospatial information at a database level, e.g. natively QGIS or similar on the database
   - This decision could be revisited again if the use case for direct geography/geometry modification becomes apparent
+- General
+  - "initialValues" provided for forms use the TypeScript "Partial" utility type, enabling the creation of initial values that aren't possible to submit (as in, user action is required to make the form possible to submit because one or more fields are missing)
